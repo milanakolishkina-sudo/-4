@@ -1,0 +1,3 @@
+Hello, Git!
+row to index
+new row in new_file.txt file from new_branch
